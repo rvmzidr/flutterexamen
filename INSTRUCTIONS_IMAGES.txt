@@ -1,0 +1,30 @@
+﻿INSTRUCTIONS POUR COPIER LES IMAGES
+=====================================
+
+Copiez manuellement vos images PNG vers le dossier:
+C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\
+
+Et renommez-les en .jpg:
+
+1. globe.png  globe.jpg
+2. Tunisia_Big.png  Tunisia_Big.jpg
+3. france.png  france.jpg
+4. allemagne.png  allemagne.jpg
+5. espagne.png  espagne.jpg
+6. italie.png  italie.jpg
+7. canada.png  canada.jpg
+8. bresil.png  bresil.jpg
+9. australie.png  australie.jpg
+10. southafrica.png  southafrica.jpg
+
+Ou utilisez ces commandes PowerShell (si les images existent):
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\globe.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\globe.jpg'
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\Tunisia_Big.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\Tunisia_Big.jpg'
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\france.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\france.jpg'
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\allemagne.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\allemagne.jpg'
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\espagne.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\espagne.jpg'
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\italie.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\italie.jpg'
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\canada.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\canada.jpg'
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\bresil.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\bresil.jpg'
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\australie.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\australie.jpg'
+Copy-Item 'C:\Users\dridi\Desktop\flutter examen\southafrica.png' 'C:\Users\dridi\Desktop\flutter examen\atlas_geo_Dridi Ramzi\lib\assets\images\southafrica.jpg'

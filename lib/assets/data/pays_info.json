@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Tunisie",
+    "capital": "Tunis",
+    "population": "12.4",
+    "area": "163610",
+    "language": "Arabe",
+    "flagAsset": "lib/assets/images/Tunisia_Big.png"
+  },
+  {
+    "name": "France",
+    "capital": "Paris",
+    "population": "67.8",
+    "area": "643801",
+    "language": "Français",
+    "flagAsset": "lib/assets/images/france.png"
+  },
+  {
+    "name": "Allemagne",
+    "capital": "Berlin",
+    "population": "83.2",
+    "area": "357022",
+    "language": "Allemand",
+    "flagAsset": "lib/assets/images/allemagne.png"
+  },
+  {
+    "name": "Espagne",
+    "capital": "Madrid",
+    "population": "47.4",
+    "area": "505990",
+    "language": "Espagnol",
+    "flagAsset": "lib/assets/images/espagne.png"
+  },
+  {
+    "name": "Italie",
+    "capital": "Rome",
+    "population": "59.1",
+    "area": "301340",
+    "language": "Italien",
+    "flagAsset": "lib/assets/images/italie.png"
+  },
+  {
+    "name": "Canada",
+    "capital": "Ottawa",
+    "population": "38.9",
+    "area": "9984670",
+    "language": "Anglais, Français",
+    "flagAsset": "lib/assets/images/canada.png"
+  },
+  {
+    "name": "Brésil",
+    "capital": "Brasília",
+    "population": "215.3",
+    "area": "8515767",
+    "language": "Portugais",
+    "flagAsset": "lib/assets/images/bresil.png"
+  },
+  {
+    "name": "Australie",
+    "capital": "Canberra",
+    "population": "26.1",
+    "area": "7692024",
+    "language": "Anglais",
+    "flagAsset": "lib/assets/images/australie.png"
+  },
+  {
+    "name": "Afrique du Sud",
+    "capital": "Pretoria",
+    "population": "60.1",
+    "area": "1221037",
+    "language": "Anglais, Afrikaans, Zoulou",
+    "flagAsset": "lib/assets/images/southafrica.png"
+  }
+]
